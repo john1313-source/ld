@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:10:44Z",
+  "generated_at": "2026-12-16T23:22:29Z",
   "ok_count": 143,
   "failed_count": 3,
   "source": "수페의 배당책 리스트",
@@ -28,7 +28,7 @@
       "live_yield_diff_5y": 0.05246289943422938,
       "live_yield_diff": 0.3259282895122592,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "DOV",
@@ -52,7 +52,7 @@
       "live_yield_diff_5y": -0.10842131328008625,
       "live_yield_diff": -0.3267541006061021,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "GPC",
@@ -76,7 +76,7 @@
       "live_yield_diff_5y": 0.2991313826778876,
       "live_yield_diff": 0.34668501397740814,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "NWN",
@@ -100,7 +100,7 @@
       "live_yield_diff_5y": -0.04185540452533243,
       "live_yield_diff": 0.11642584921715919,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "PG",
@@ -124,7 +124,7 @@
       "live_yield_diff_5y": -0.020639207854799977,
       "live_yield_diff": -0.05137433162604061,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "PH",
@@ -148,7 +148,7 @@
       "live_yield_diff_5y": -0.3000710105751651,
       "live_yield_diff": -0.4470846637336935,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "EMR",
@@ -172,7 +172,7 @@
       "live_yield_diff_5y": -0.22317953486143313,
       "live_yield_diff": -0.4302417642713087,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CINF",
@@ -196,7 +196,7 @@
       "live_yield_diff_5y": -0.0772330412669667,
       "live_yield_diff": -0.2059077868981854,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CL",
@@ -220,7 +220,7 @@
       "live_yield_diff_5y": -0.04420917614437229,
       "live_yield_diff": -0.02583938067279115,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "JNJ",
@@ -244,7 +244,7 @@
       "live_yield_diff_5y": -0.23547414325223878,
       "live_yield_diff": -0.22236174251904003,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "KO",
@@ -268,7 +268,7 @@
       "live_yield_diff_5y": -0.212212697930625,
       "live_yield_diff": -0.25858519384413187,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "LOW",
@@ -292,7 +292,7 @@
       "live_yield_diff_5y": 0.17847660851555255,
       "live_yield_diff": 0.4069605905130763,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "LANC",
@@ -316,7 +316,7 @@
       "live_yield_diff_5y": null,
       "live_yield_diff": null,
       "status": "failed",
-      "fetched_at": "2026-12-16T22:07:54Z",
+      "fetched_at": "2026-12-16T23:19:46Z",
       "error": "LANC: missing price or dividend"
     },
     {
@@ -341,7 +341,7 @@
       "live_yield_diff_5y": 0.005031591795572033,
       "live_yield_diff": 0.16293165472717577,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "FMCB",
@@ -365,7 +365,7 @@
       "live_yield_diff_5y": -0.08212453820950573,
       "live_yield_diff": -0.1330957373502368,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ITW",
@@ -389,7 +389,7 @@
       "live_yield_diff_5y": 0.14065883171969193,
       "live_yield_diff": 0.18224638199582713,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "HRL",
@@ -413,7 +413,7 @@
       "live_yield_diff_5y": 0.8143499688770012,
       "live_yield_diff": 1.9822981654687695,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "TR",
@@ -437,7 +437,7 @@
       "live_yield_diff_5y": 0.1047880756892925,
       "live_yield_diff": -0.03553107578593895,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ABM",
@@ -461,7 +461,7 @@
       "live_yield_diff_5y": 0.09537425540529519,
       "live_yield_diff": 0.18828927746144478,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CWT",
@@ -485,7 +485,7 @@
       "live_yield_diff_5y": 0.18700996893063176,
       "live_yield_diff": 0.459144983056238,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "FRT",
@@ -509,7 +509,7 @@
       "live_yield_diff_5y": 0.07721958622044901,
       "live_yield_diff": 0.22117549619119672,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SCL",
@@ -533,7 +533,7 @@
       "live_yield_diff_5y": 0.2678365390769949,
       "live_yield_diff": 1.05735762147025,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SJW",
@@ -557,7 +557,7 @@
       "live_yield_diff_5y": null,
       "live_yield_diff": null,
       "status": "failed",
-      "fetched_at": "2026-12-16T22:07:54Z",
+      "fetched_at": "2026-12-16T23:19:46Z",
       "error": "SJW: missing price or dividend"
     },
     {
@@ -582,7 +582,7 @@
       "live_yield_diff_5y": -0.04944340126987326,
       "live_yield_diff": 0.4547369096282941,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CBSH",
@@ -606,7 +606,7 @@
       "live_yield_diff_5y": 0.32479612968460864,
       "live_yield_diff": 0.4136876887809121,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "FUL",
@@ -630,7 +630,7 @@
       "live_yield_diff_5y": 0.6167960084475113,
       "live_yield_diff": 0.8375845350292213,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "TGT",
@@ -654,7 +654,7 @@
       "live_yield_diff_5y": -0.1072175472402846,
       "live_yield_diff": 0.03351567375134408,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "MO",
@@ -678,7 +678,7 @@
       "live_yield_diff_5y": -0.18507155599301292,
       "live_yield_diff": -0.07658367411065571,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "MSA",
@@ -702,7 +702,7 @@
       "live_yield_diff_5y": -0.04856583860452546,
       "live_yield_diff": -0.22555522982241033,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SYY",
@@ -726,7 +726,7 @@
       "live_yield_diff_5y": 0.10089887584029848,
       "live_yield_diff": 0.20737582207768385,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "UVV",
@@ -750,7 +750,7 @@
       "live_yield_diff_5y": 0.5921097643357676,
       "live_yield_diff": 0.9708952752487582,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "BKH",
@@ -774,7 +774,7 @@
       "live_yield_diff_5y": 0.8792358332159425,
       "live_yield_diff": -0.052321306919740705,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "GWW",
@@ -798,7 +798,7 @@
       "live_yield_diff_5y": -0.2555678473078912,
       "live_yield_diff": -0.5421354876473732,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "NFG",
@@ -822,7 +822,7 @@
       "live_yield_diff_5y": 0.13026373868352406,
       "live_yield_diff": -0.017748200655863435,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "TNC",
@@ -846,7 +846,7 @@
       "live_yield_diff_5y": 0.25677044279411504,
       "live_yield_diff": 0.38841988777850434,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ABBV",
@@ -870,7 +870,7 @@
       "live_yield_diff_5y": -0.2994238072973689,
       "live_yield_diff": -0.3505106985060337,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ABT",
@@ -894,7 +894,7 @@
       "live_yield_diff_5y": 0.2949755246603178,
       "live_yield_diff": 0.4335739472674933,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "BDX",
@@ -918,7 +918,7 @@
       "live_yield_diff_5y": 0.125919715658237,
       "live_yield_diff": 0.45166142983174845,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CDUAF",
@@ -942,7 +942,7 @@
       "live_yield_diff_5y": -0.23826678153002487,
       "live_yield_diff": -0.2904192461623096,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "KMB",
@@ -966,7 +966,7 @@
       "live_yield_diff_5y": 0.2650607325508079,
       "live_yield_diff": 0.5108691502824715,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "PEP",
@@ -990,7 +990,7 @@
       "live_yield_diff_5y": 0.31472203109541635,
       "live_yield_diff": 0.5353839184899856,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "PPG",
@@ -1014,7 +1014,7 @@
       "live_yield_diff_5y": 0.20153780800424415,
       "live_yield_diff": 0.588603317067297,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "GRC",
@@ -1038,7 +1038,7 @@
       "live_yield_diff_5y": -0.38818718557828547,
       "live_yield_diff": -0.5024260675271359,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "MSEX",
@@ -1062,7 +1062,7 @@
       "live_yield_diff_5y": 0.2287999321178222,
       "live_yield_diff": 0.3833711812289658,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "NUE",
@@ -1086,7 +1086,7 @@
       "live_yield_diff_5y": -0.3019185037262964,
       "live_yield_diff": -0.5025358311156816,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SPGI",
@@ -1110,7 +1110,7 @@
       "live_yield_diff_5y": 0.008986969767800458,
       "live_yield_diff": -0.10573726029770561,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "WMT",
@@ -1134,7 +1134,7 @@
       "live_yield_diff_5y": -0.3174469809236675,
       "live_yield_diff": -0.5657739912084218,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ED",
@@ -1158,7 +1158,7 @@
       "live_yield_diff_5y": -0.08159352746602426,
       "live_yield_diff": -0.1411901024142904,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ADM",
@@ -1182,7 +1182,7 @@
       "live_yield_diff_5y": 0.20720869893745772,
       "live_yield_diff": 0.20485036707363438,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ADP",
@@ -1206,7 +1206,7 @@
       "live_yield_diff_5y": 0.10373181184194541,
       "live_yield_diff": 0.2370730353888492,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "MCD",
@@ -1230,7 +1230,7 @@
       "live_yield_diff_5y": 0.16567065513784973,
       "live_yield_diff": 0.16457284916066275,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "MDT",
@@ -1254,7 +1254,7 @@
       "live_yield_diff_5y": 0.016615846589409743,
       "live_yield_diff": 0.21531785437124745,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "PNR",
@@ -1278,7 +1278,7 @@
       "live_yield_diff_5y": 0.26222288484864487,
       "live_yield_diff": 0.1070260691835249,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CLX",
@@ -1302,7 +1302,7 @@
       "live_yield_diff_5y": 0.24543019803876093,
       "live_yield_diff": 0.7170061915609799,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SHW",
@@ -1326,7 +1326,7 @@
       "live_yield_diff_5y": 0.029609952957492976,
       "live_yield_diff": 0.09434872599101259,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "BEN",
@@ -1350,7 +1350,7 @@
       "live_yield_diff_5y": -0.08481151475459302,
       "live_yield_diff": -0.05009358761142703,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "AFL",
@@ -1374,7 +1374,7 @@
       "live_yield_diff_5y": 0.01004721311404039,
       "live_yield_diff": 0.02151814454271479,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "APD",
@@ -1398,7 +1398,7 @@
       "live_yield_diff_5y": 0.07598585585464804,
       "live_yield_diff": 0.1334411308607031,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CTAS",
@@ -1422,7 +1422,7 @@
       "live_yield_diff_5y": 0.020685583914959598,
       "live_yield_diff": -0.027541913056419988,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "XOM",
@@ -1446,7 +1446,7 @@
       "live_yield_diff_5y": -0.1397873046516411,
       "live_yield_diff": -0.35139208561551655,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "AMCR",
@@ -1470,7 +1470,7 @@
       "live_yield_diff_5y": 0.2853901279534975,
       "live_yield_diff": 0.6107387697640974,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ATO",
@@ -1494,7 +1494,7 @@
       "live_yield_diff_5y": 0.028256607265793408,
       "live_yield_diff": 0.09003071145380087,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "BF.B",
@@ -1518,7 +1518,7 @@
       "live_yield_diff_5y": null,
       "live_yield_diff": null,
       "status": "failed",
-      "fetched_at": "2026-12-16T22:07:54Z",
+      "fetched_at": "2026-12-16T23:19:46Z",
       "error": "BF.B: missing price or dividend"
     },
     {
@@ -1543,7 +1543,7 @@
       "live_yield_diff_5y": 0.3213245906243094,
       "live_yield_diff": 0.5815229719710605,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CAH",
@@ -1567,7 +1567,7 @@
       "live_yield_diff_5y": -0.5698829307535471,
       "live_yield_diff": -0.7291537779936905,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CVX",
@@ -1591,7 +1591,7 @@
       "live_yield_diff_5y": -0.06704474052066656,
       "live_yield_diff": -0.12618207005708246,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "MKC",
@@ -1615,7 +1615,7 @@
       "live_yield_diff_5y": 0.932897854506689,
       "live_yield_diff": 1.4527653385731982,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "GD",
@@ -1639,7 +1639,7 @@
       "live_yield_diff_5y": -0.12646711953639356,
       "live_yield_diff": -0.16153034041358755,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CB",
@@ -1663,7 +1663,7 @@
       "live_yield_diff_5y": -0.09783473914818021,
       "live_yield_diff": -0.3633502658180944,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ECL",
@@ -1687,7 +1687,7 @@
       "live_yield_diff_5y": -0.0032281607860930295,
       "live_yield_diff": 0.03150023198139609,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "LIN",
@@ -1711,7 +1711,7 @@
       "live_yield_diff_5y": -0.03301534228580933,
       "live_yield_diff": -0.27808623276218203,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ROP",
@@ -1735,7 +1735,7 @@
       "live_yield_diff_5y": 0.36697480004266775,
       "live_yield_diff": 0.6449999383865496,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "WST",
@@ -1759,7 +1759,7 @@
       "live_yield_diff_5y": 0.03317669160995428,
       "live_yield_diff": -0.32197696478398885,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "AOS",
@@ -1783,7 +1783,7 @@
       "live_yield_diff_5y": 0.33672271641057133,
       "live_yield_diff": 0.6993573335943547,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "BRO",
@@ -1807,7 +1807,7 @@
       "live_yield_diff_5y": 0.2883713305576048,
       "live_yield_diff": 0.02179487618576987,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CAT",
@@ -1831,7 +1831,7 @@
       "live_yield_diff_5y": -0.253163557662329,
       "live_yield_diff": -0.5053128083509153,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ESS",
@@ -1855,7 +1855,7 @@
       "live_yield_diff_5y": 0.09159655526460743,
       "live_yield_diff": 0.2406082210590355,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "IBM",
@@ -1879,7 +1879,7 @@
       "live_yield_diff_5y": -0.3117021060810018,
       "live_yield_diff": -0.39225932626520144,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ALB",
@@ -1903,7 +1903,7 @@
       "live_yield_diff_5y": 0.8112734610634731,
       "live_yield_diff": 0.5342947623480323,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "EXPD",
@@ -1927,7 +1927,7 @@
       "live_yield_diff_5y": -0.30393818748940976,
       "live_yield_diff": -0.35938662346617384,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CHD",
@@ -1951,7 +1951,7 @@
       "live_yield_diff_5y": -0.05940033701097125,
       "live_yield_diff": -0.13496763523807417,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "NEE",
@@ -1975,7 +1975,7 @@
       "live_yield_diff_5y": 0.14164875074479408,
       "live_yield_diff": 0.27209595519232394,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "O",
@@ -1999,7 +1999,7 @@
       "live_yield_diff_5y": 0.1026702504902639,
       "live_yield_diff": 0.2797407571892284,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SJM",
@@ -2023,7 +2023,7 @@
       "live_yield_diff_5y": 0.03206167417503176,
       "live_yield_diff": 0.234335071141143,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "CHRW",
@@ -2047,7 +2047,7 @@
       "live_yield_diff_5y": -0.17538618825769284,
       "live_yield_diff": -0.2125341017674438,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "TTC",
@@ -2071,7 +2071,7 @@
       "live_yield_diff_5y": 0.06392492758426825,
       "live_yield_diff": 0.26907448576373244,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "COST",
@@ -2095,7 +2095,7 @@
       "live_yield_diff_5y": -0.6752767031741078,
       "live_yield_diff": -0.7514301603949513,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "MSFT",
@@ -2119,7 +2119,7 @@
       "live_yield_diff_5y": 0.12396496541115894,
       "live_yield_diff": -0.3174470428253442,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "WSM",
@@ -2143,7 +2143,7 @@
       "live_yield_diff_5y": -0.07755930751897001,
       "live_yield_diff": -0.279039825909585,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "KR",
@@ -2167,7 +2167,7 @@
       "live_yield_diff_5y": 0.06573426185971347,
       "live_yield_diff": 0.2581523109017673,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "MCK",
@@ -2191,7 +2191,7 @@
       "live_yield_diff_5y": -0.27460170054529076,
       "live_yield_diff": -0.5343628949802607,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "BLK",
@@ -2215,7 +2215,7 @@
       "live_yield_diff_5y": -0.13344531125108536,
       "live_yield_diff": -0.1036725289997774,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "HD",
@@ -2239,7 +2239,7 @@
       "live_yield_diff_5y": 0.10877113825574083,
       "live_yield_diff": 0.3139384023966707,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "MCO",
@@ -2263,7 +2263,7 @@
       "live_yield_diff_5y": 0.029466032058815077,
       "live_yield_diff": -0.1328985549186172,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "MKTX",
@@ -2287,7 +2287,7 @@
       "live_yield_diff_5y": 0.38217874512220845,
       "live_yield_diff": 1.4054658788867183,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "UNH",
@@ -2311,7 +2311,7 @@
       "live_yield_diff_5y": 0.510789632204851,
       "live_yield_diff": 0.974356484511743,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "AVGO",
@@ -2335,7 +2335,7 @@
       "live_yield_diff_5y": -0.524407913958225,
       "live_yield_diff": -0.6377079155883509,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "BBY",
@@ -2359,7 +2359,7 @@
       "live_yield_diff_5y": -0.127141537887454,
       "live_yield_diff": 0.19276969301404334,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "HPQ",
@@ -2383,7 +2383,7 @@
       "live_yield_diff_5y": 0.13981554086048809,
       "live_yield_diff": 0.4163768500432233,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "INTU",
@@ -2407,7 +2407,7 @@
       "live_yield_diff_5y": 1.5999256258005587,
       "live_yield_diff": 1.7564388069047543,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "LFUS",
@@ -2431,7 +2431,7 @@
       "live_yield_diff_5y": -0.15242983226129345,
       "live_yield_diff": -0.04703311731720666,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "POOL",
@@ -2455,7 +2455,7 @@
       "live_yield_diff_5y": 0.6922253251278306,
       "live_yield_diff": 1.4625444246178272,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SBUX",
@@ -2479,7 +2479,7 @@
       "live_yield_diff_5y": 0.02623102527529888,
       "live_yield_diff": 0.37773442545707425,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "TSCO",
@@ -2503,7 +2503,7 @@
       "live_yield_diff_5y": 0.4638286594775584,
       "live_yield_diff": 1.0491016422671966,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "AMGN",
@@ -2527,7 +2527,7 @@
       "live_yield_diff_5y": -0.26366571004653694,
       "live_yield_diff": -0.18439314039909235,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "FNF",
@@ -2551,7 +2551,7 @@
       "live_yield_diff_5y": 0.35055635351992964,
       "live_yield_diff": 0.7581435762522845,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "TSN",
@@ -2575,7 +2575,7 @@
       "live_yield_diff_5y": 0.015369832797240192,
       "live_yield_diff": 0.4969841812389772,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "AMT",
@@ -2599,7 +2599,7 @@
       "live_yield_diff_5y": 0.19311843657718725,
       "live_yield_diff": 0.6282671493506284,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "NKE",
@@ -2623,7 +2623,7 @@
       "live_yield_diff_5y": 1.4420194305809397,
       "live_yield_diff": 3.378838973669668,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "JPM",
@@ -2647,7 +2647,7 @@
       "live_yield_diff_5y": -0.06306650931720914,
       "live_yield_diff": -0.05589118921327523,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "DKS",
@@ -2671,7 +2671,7 @@
       "live_yield_diff_5y": 0.6054610517855175,
       "live_yield_diff": 0.5710087335494695,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "MSCI",
@@ -2695,7 +2695,7 @@
       "live_yield_diff_5y": 0.10048876278036296,
       "live_yield_diff": 0.30065222418095117,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ALLY",
@@ -2719,7 +2719,7 @@
       "live_yield_diff_5y": 0.17366734087662594,
       "live_yield_diff": 0.758198540344378,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "FMC",
@@ -2743,7 +2743,7 @@
       "live_yield_diff_5y": 1.8927465736050488,
       "live_yield_diff": 3.616079356902936,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SLGN",
@@ -2767,7 +2767,7 @@
       "live_yield_diff_5y": 0.37342884011586996,
       "live_yield_diff": 0.6605549020964505,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "ASML",
@@ -2791,7 +2791,7 @@
       "live_yield_diff_5y": -0.20908628225568954,
       "live_yield_diff": -0.22961017982084722,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SCHD",
@@ -2816,7 +2816,7 @@
       "live_yield_diff_5y": 0.12747972221070272,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "VIG",
@@ -2841,7 +2841,7 @@
       "live_yield_diff_5y": 0.10663881968846887,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "VYM",
@@ -2866,7 +2866,7 @@
       "live_yield_diff_5y": 0.08956465490881942,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "DGRO",
@@ -2891,7 +2891,7 @@
       "live_yield_diff_5y": 0.1537585162054907,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "DGRW",
@@ -2916,7 +2916,7 @@
       "live_yield_diff_5y": -0.1304424488812239,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "NOBL",
@@ -2941,7 +2941,7 @@
       "live_yield_diff_5y": 0.2848584562262597,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SDY",
@@ -2966,7 +2966,7 @@
       "live_yield_diff_5y": 0.2199003678154911,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "DVY",
@@ -2991,7 +2991,7 @@
       "live_yield_diff_5y": 0.35254138570205573,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "HDV",
@@ -3016,7 +3016,7 @@
       "live_yield_diff_5y": 0.1379131618014486,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SPYD",
@@ -3041,7 +3041,7 @@
       "live_yield_diff_5y": 0.25618910934037387,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SPHD",
@@ -3066,7 +3066,7 @@
       "live_yield_diff_5y": 0.32374001128744034,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "RDVY",
@@ -3091,7 +3091,7 @@
       "live_yield_diff_5y": -0.21863997430000273,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "JEPI",
@@ -3116,7 +3116,7 @@
       "live_yield_diff_5y": 0.07136884489646445,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "JEPQ",
@@ -3141,7 +3141,7 @@
       "live_yield_diff_5y": 0.3967530986819137,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "QYLD",
@@ -3166,7 +3166,7 @@
       "live_yield_diff_5y": 0.15531278934336448,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "XYLD",
@@ -3191,7 +3191,7 @@
       "live_yield_diff_5y": 0.09713494802511258,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "RYLD",
@@ -3216,7 +3216,7 @@
       "live_yield_diff_5y": 0.16794082298068314,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "DIVO",
@@ -3241,7 +3241,7 @@
       "live_yield_diff_5y": 0.3545471335928048,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "VNQ",
@@ -3266,7 +3266,7 @@
       "live_yield_diff_5y": 0.24538426164575491,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SCHH",
@@ -3291,7 +3291,7 @@
       "live_yield_diff_5y": 0.3190655807113592,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "PFF",
@@ -3316,7 +3316,7 @@
       "live_yield_diff_5y": 0.1357616546248286,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "PFFD",
@@ -3341,7 +3341,7 @@
       "live_yield_diff_5y": 0.3016087225068769,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "VYMI",
@@ -3366,7 +3366,7 @@
       "live_yield_diff_5y": 0.11782736971849916,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "IDV",
@@ -3391,7 +3391,7 @@
       "live_yield_diff_5y": 0.21598262536501509,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "SCHY",
@@ -3416,7 +3416,7 @@
       "live_yield_diff_5y": 0.23818488217547854,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "XLU",
@@ -3441,7 +3441,7 @@
       "live_yield_diff_5y": 0.25751928301464927,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "FDVV",
@@ -3466,7 +3466,7 @@
       "live_yield_diff_5y": 0.15403937340328575,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "VOO",
@@ -3491,7 +3491,7 @@
       "live_yield_diff_5y": 0.08018576958526002,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "QQQ",
@@ -3516,7 +3516,7 @@
       "live_yield_diff_5y": 0.027488144062369924,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     },
     {
       "ticker": "DIA",
@@ -3541,7 +3541,7 @@
       "live_yield_diff_5y": -0.03694960141964728,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-16T22:07:54Z"
+      "fetched_at": "2026-12-16T23:19:46Z"
     }
   ]
 }
