@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:38:33Z",
+  "generated_at": "2026-12-30T01:01:37Z",
   "ok_count": 143,
   "failed_count": 3,
   "source": "수페의 배당책 리스트",
@@ -28,7 +28,7 @@
       "live_yield_diff_5y": 0.07564248872836432,
       "live_yield_diff": 0.3542297337068135,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "DOV",
@@ -52,7 +52,7 @@
       "live_yield_diff_5y": -0.1307806785000295,
       "live_yield_diff": -0.34343565965340667,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "GPC",
@@ -76,7 +76,7 @@
       "live_yield_diff_5y": 0.23700986966388157,
       "live_yield_diff": 0.28255167675853254,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "NWN",
@@ -100,7 +100,7 @@
       "live_yield_diff_5y": -0.06857670297295754,
       "live_yield_diff": 0.08552848901566237,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "PG",
@@ -124,7 +124,7 @@
       "live_yield_diff_5y": -0.033740356824470394,
       "live_yield_diff": -0.06506449086635228,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "PH",
@@ -148,7 +148,7 @@
       "live_yield_diff_5y": -0.3342047150972782,
       "live_yield_diff": -0.47405415672453755,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "EMR",
@@ -172,7 +172,7 @@
       "live_yield_diff_5y": -0.26064491138121265,
       "live_yield_diff": -0.4579783997489761,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CINF",
@@ -196,7 +196,7 @@
       "live_yield_diff_5y": -0.1598160368124197,
       "live_yield_diff": -0.2433835881567705,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CL",
@@ -220,7 +220,7 @@
       "live_yield_diff_5y": -0.05934942232725433,
       "live_yield_diff": -0.04160088260138368,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "JNJ",
@@ -244,7 +244,7 @@
       "live_yield_diff_5y": -0.25390341998330385,
       "live_yield_diff": -0.24121898562784103,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "KO",
@@ -268,7 +268,7 @@
       "live_yield_diff_5y": -0.22465984001246936,
       "live_yield_diff": -0.27079855524625046,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "LOW",
@@ -292,7 +292,7 @@
       "live_yield_diff_5y": 0.15408407335384675,
       "live_yield_diff": 0.37824576878548977,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "LANC",
@@ -316,7 +316,7 @@
       "live_yield_diff_5y": null,
       "live_yield_diff": null,
       "status": "failed",
-      "fetched_at": "2026-12-29T22:34:47Z",
+      "fetched_at": "2026-12-30T00:58:48Z",
       "error": "LANC: missing price or dividend"
     },
     {
@@ -341,7 +341,7 @@
       "live_yield_diff_5y": -0.04537755654508421,
       "live_yield_diff": 0.16468447890851634,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "FMCB",
@@ -365,7 +365,7 @@
       "live_yield_diff_5y": -0.07302015283917647,
       "live_yield_diff": -0.12498136288651325,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ITW",
@@ -389,7 +389,7 @@
       "live_yield_diff_5y": 0.08413958523339345,
       "live_yield_diff": 0.12354134218898485,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "HRL",
@@ -413,7 +413,7 @@
       "live_yield_diff_5y": 0.7525424899840708,
       "live_yield_diff": 1.8855837548066199,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "TR",
@@ -437,7 +437,7 @@
       "live_yield_diff_5y": 0.04124920047099139,
       "live_yield_diff": -0.04680805247450445,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ABM",
@@ -461,7 +461,7 @@
       "live_yield_diff_5y": 0.1585117961439911,
       "live_yield_diff": 0.25525175884646717,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CWT",
@@ -485,7 +485,7 @@
       "live_yield_diff_5y": 0.21812029057272728,
       "live_yield_diff": 0.4970251735239371,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "FRT",
@@ -509,7 +509,7 @@
       "live_yield_diff_5y": 0.048527076092553245,
       "live_yield_diff": 0.18885058429676044,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SCL",
@@ -533,7 +533,7 @@
       "live_yield_diff_5y": 0.26743338273228145,
       "live_yield_diff": 1.0556789936392557,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SJW",
@@ -557,7 +557,7 @@
       "live_yield_diff_5y": null,
       "live_yield_diff": null,
       "status": "failed",
-      "fetched_at": "2026-12-29T22:34:47Z",
+      "fetched_at": "2026-12-30T00:58:48Z",
       "error": "SJW: missing price or dividend"
     },
     {
@@ -582,7 +582,7 @@
       "live_yield_diff_5y": -0.09467397493298599,
       "live_yield_diff": 0.38426326740967304,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CBSH",
@@ -606,7 +606,7 @@
       "live_yield_diff_5y": 0.3276328455561164,
       "live_yield_diff": 0.4183989822343915,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "FUL",
@@ -630,7 +630,7 @@
       "live_yield_diff_5y": 0.5779139969495227,
       "live_yield_diff": 0.7962772689698576,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "TGT",
@@ -654,7 +654,7 @@
       "live_yield_diff_5y": -0.10389522853555404,
       "live_yield_diff": 0.03613193346561056,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "MO",
@@ -678,7 +678,7 @@
       "live_yield_diff_5y": -0.2495791012531885,
       "live_yield_diff": -0.11291244432322517,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "MSA",
@@ -702,7 +702,7 @@
       "live_yield_diff_5y": -0.09413071128185248,
       "live_yield_diff": -0.26287785816193465,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SYY",
@@ -726,7 +726,7 @@
       "live_yield_diff_5y": 0.04782223014915446,
       "live_yield_diff": 0.14935373884931005,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "UVV",
@@ -750,7 +750,7 @@
       "live_yield_diff_5y": 0.5194348130428241,
       "live_yield_diff": 0.8846721268815949,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "BKH",
@@ -774,7 +774,7 @@
       "live_yield_diff_5y": 2.99715490909056,
       "live_yield_diff": -0.052321306919740705,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "GWW",
@@ -798,7 +798,7 @@
       "live_yield_diff_5y": -0.2756168354831763,
       "live_yield_diff": -0.5547714758689378,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "NFG",
@@ -822,7 +822,7 @@
       "live_yield_diff_5y": 0.07163889541150442,
       "live_yield_diff": -0.06806989053444842,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "TNC",
@@ -846,7 +846,7 @@
       "live_yield_diff_5y": 0.22234223505335782,
       "live_yield_diff": 0.35078246691397513,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ABBV",
@@ -870,7 +870,7 @@
       "live_yield_diff_5y": -0.3237839722387139,
       "live_yield_diff": -0.37371305272688327,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ABT",
@@ -894,7 +894,7 @@
       "live_yield_diff_5y": 0.2687510382172436,
       "live_yield_diff": 0.40422705676518783,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "BDX",
@@ -918,7 +918,7 @@
       "live_yield_diff_5y": 0.09229778993872281,
       "live_yield_diff": 0.4056177609055961,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CDUAF",
@@ -942,7 +942,7 @@
       "live_yield_diff_5y": -0.23008000727218858,
       "live_yield_diff": -0.2829871098386008,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "KMB",
@@ -966,7 +966,7 @@
       "live_yield_diff_5y": 0.27628653991886065,
       "live_yield_diff": 0.5244188193094566,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "PEP",
@@ -990,7 +990,7 @@
       "live_yield_diff_5y": 0.2610540771251454,
       "live_yield_diff": 0.47314594068634125,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "PPG",
@@ -1014,7 +1014,7 @@
       "live_yield_diff_5y": 0.15924400851703113,
       "live_yield_diff": 0.5324234595848152,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "GRC",
@@ -1038,7 +1038,7 @@
       "live_yield_diff_5y": -0.41603747642568545,
       "live_yield_diff": -0.5250169518204747,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "MSEX",
@@ -1062,7 +1062,7 @@
       "live_yield_diff_5y": 0.26761602170207427,
       "live_yield_diff": 0.4268436071584323,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "NUE",
@@ -1086,7 +1086,7 @@
       "live_yield_diff_5y": -0.3789138127271277,
       "live_yield_diff": -0.5577201943221285,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SPGI",
@@ -1110,7 +1110,7 @@
       "live_yield_diff_5y": -0.039327275449342454,
       "live_yield_diff": -0.14907874606047317,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "WMT",
@@ -1134,7 +1134,7 @@
       "live_yield_diff_5y": -0.34573764432388304,
       "live_yield_diff": -0.5838246359964676,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ED",
@@ -1158,7 +1158,7 @@
       "live_yield_diff_5y": -0.11518024865762191,
       "live_yield_diff": -0.17288183834152035,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ADM",
@@ -1182,7 +1182,7 @@
       "live_yield_diff_5y": 0.17235229537085012,
       "live_yield_diff": 0.17134489999524027,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ADP",
@@ -1206,7 +1206,7 @@
       "live_yield_diff_5y": 0.04925700926853308,
       "live_yield_diff": 0.1736719973654286,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "MCD",
@@ -1230,7 +1230,7 @@
       "live_yield_diff_5y": 0.12095235113937898,
       "live_yield_diff": 0.11985871824513845,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "MDT",
@@ -1254,7 +1254,7 @@
       "live_yield_diff_5y": -0.02345776558794822,
       "live_yield_diff": 0.2295069289425566,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "PNR",
@@ -1278,7 +1278,7 @@
       "live_yield_diff_5y": 0.2995869201458922,
       "live_yield_diff": 0.14087736090759873,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CLX",
@@ -1302,7 +1302,7 @@
       "live_yield_diff_5y": 0.30603984385808386,
       "live_yield_diff": 0.7998586399933362,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SHW",
@@ -1326,7 +1326,7 @@
       "live_yield_diff_5y": 0.004111258441003761,
       "live_yield_diff": 0.06710951711627001,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "BEN",
@@ -1350,7 +1350,7 @@
       "live_yield_diff_5y": -0.07973527645862595,
       "live_yield_diff": -0.04492892383222502,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "AFL",
@@ -1374,7 +1374,7 @@
       "live_yield_diff_5y": -0.032310178158337734,
       "live_yield_diff": -0.021244732015093422,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "APD",
@@ -1398,7 +1398,7 @@
       "live_yield_diff_5y": 0.021044683947308292,
       "live_yield_diff": 0.07552337531254143,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CTAS",
@@ -1422,7 +1422,7 @@
       "live_yield_diff_5y": -0.04089953718143208,
       "live_yield_diff": -0.0872351613686639,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "XOM",
@@ -1439,14 +1439,14 @@
       "yield_diff_baseline": -0.332146,
       "note": null,
       "asset_category": "주식",
-      "price": 162.83999633789062,
+      "price": 162.84,
       "live_dividend": 4.28,
-      "live_yield": 0.026283469026362923,
-      "avg_yield_5y": 0.03386634858169768,
-      "live_yield_diff_5y": -0.2239060268644597,
-      "live_yield_diff": -0.4148827019954826,
+      "live_yield": 0.02628346843527389,
+      "avg_yield_5y": 0.033867505109015664,
+      "live_yield_diff_5y": -0.2239325468271022,
+      "live_yield_diff": -0.4148827151541877,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "AMCR",
@@ -1463,14 +1463,14 @@
       "yield_diff_baseline": 0.293926,
       "note": "평균 배당률(6년) | ★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 41.2599983215332,
+      "price": 41.26,
       "live_dividend": 2.64,
-      "live_yield": 0.06398449121172671,
-      "avg_yield_5y": 0.05125145290459536,
-      "live_yield_diff_5y": 0.24844248475909386,
-      "live_yield_diff": 0.5650635034544115,
+      "live_yield": 0.06398448860882211,
+      "avg_yield_5y": 0.05124938236506538,
+      "live_yield_diff_5y": 0.2484928726172852,
+      "live_yield_diff": 0.5650634397872492,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ATO",
@@ -1487,14 +1487,14 @@
       "yield_diff_baseline": 0.007719,
       "note": null,
       "asset_category": "주식",
-      "price": 166.4199981689453,
+      "price": 166.42,
       "live_dividend": 4.09,
-      "live_yield": 0.024576373302491787,
-      "avg_yield_5y": 0.024728605553502696,
-      "live_yield_diff_5y": -0.006156119506275421,
-      "live_yield_diff": 0.05387535602451916,
+      "live_yield": 0.02457637303208749,
+      "avg_yield_5y": 0.02472784003387666,
+      "live_yield_diff_5y": -0.006125363217396325,
+      "live_yield_diff": 0.05387534442913767,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "BF.B",
@@ -1518,7 +1518,7 @@
       "live_yield_diff_5y": null,
       "live_yield_diff": null,
       "status": "failed",
-      "fetched_at": "2026-12-29T22:34:47Z",
+      "fetched_at": "2026-12-30T00:58:48Z",
       "error": "BF.B: missing price or dividend"
     },
     {
@@ -1536,14 +1536,14 @@
       "yield_diff_baseline": 0.338936,
       "note": null,
       "asset_category": "주식",
-      "price": 94.37999725341797,
+      "price": 94.38,
       "live_dividend": 5.2,
-      "live_yield": 0.055096420336160606,
-      "avg_yield_5y": 0.04526266842996856,
-      "live_yield_diff_5y": 0.2172596589484567,
-      "live_yield_diff": 0.5433170962509972,
+      "live_yield": 0.05509641873278237,
+      "avg_yield_5y": 0.04525907444247683,
+      "live_yield_diff_5y": 0.2173562851535677,
+      "live_yield_diff": 0.5433170513384417,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CAH",
@@ -1560,14 +1560,14 @@
       "yield_diff_baseline": -0.638889,
       "note": null,
       "asset_category": "주식",
-      "price": 282.1000061035156,
+      "price": 282.1,
       "live_dividend": 2.06,
-      "live_yield": 0.0073023748863163445,
-      "avg_yield_5y": 0.01812373700523392,
-      "live_yield_diff_5y": -0.5970822747975484,
-      "live_yield_diff": -0.7464453164473491,
+      "live_yield": 0.007302375044310528,
+      "avg_yield_5y": 0.018125388399098802,
+      "live_yield_diff_5y": -0.5971189756864133,
+      "live_yield_diff": -0.7464453109614401,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CVX",
@@ -1584,14 +1584,14 @@
       "yield_diff_baseline": -0.029815,
       "note": null,
       "asset_category": "주식",
-      "price": 215.1300048828125,
+      "price": 215.13,
       "live_dividend": 7.12,
-      "live_yield": 0.03309626662202917,
-      "avg_yield_5y": 0.03956605571870465,
-      "live_yield_diff_5y": -0.1635186772892532,
-      "live_yield_diff": -0.21684177420659795,
+      "live_yield": 0.03309626737321619,
+      "avg_yield_5y": 0.039569120829370995,
+      "live_yield_diff_5y": -0.16358345397834043,
+      "live_yield_diff": -0.21684175643123063,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "MKC",
@@ -1608,14 +1608,14 @@
       "yield_diff_baseline": 0.246475,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 47.630001068115234,
+      "price": 47.63,
       "live_dividend": 2.04,
-      "live_yield": 0.04283014810523759,
-      "avg_yield_5y": 0.02444400880846207,
-      "live_yield_diff_5y": 0.7521736488006243,
-      "live_yield_diff": 1.4156879923991872,
+      "live_yield": 0.04283014906571488,
+      "avg_yield_5y": 0.02444102050573672,
+      "live_yield_diff_5y": 0.7523879191403617,
+      "live_yield_diff": 1.4156880465716235,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "GD",
@@ -1632,14 +1632,14 @@
       "yield_diff_baseline": -0.1292,
       "note": null,
       "asset_category": "주식",
-      "price": 380.4700012207031,
+      "price": 380.47,
       "live_dividend": 6.36,
-      "live_yield": 0.0167161667926368,
-      "avg_yield_5y": 0.02027580500973158,
-      "live_yield_diff_5y": -0.17556088231201153,
-      "live_yield_diff": -0.20888940877251294,
+      "live_yield": 0.016716166846269087,
+      "avg_yield_5y": 0.02027674853938486,
+      "live_yield_diff_5y": -0.17559924295553705,
+      "live_yield_diff": -0.20888940623430727,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CB",
@@ -1656,14 +1656,14 @@
       "yield_diff_baseline": -0.66286,
       "note": null,
       "asset_category": "주식",
-      "price": 365.1000061035156,
+      "price": 365.1,
       "live_dividend": 4.08,
-      "live_yield": 0.011175020355500106,
-      "avg_yield_5y": 0.012972808750214851,
-      "live_yield_diff_5y": -0.13858127637046763,
-      "live_yield_diff": -0.39233168268079904,
+      "live_yield": 0.011175020542317173,
+      "avg_yield_5y": 0.012973561479777402,
+      "live_yield_diff_5y": -0.1386312417190694,
+      "live_yield_diff": -0.3923316725221766,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ECL",
@@ -1680,14 +1680,14 @@
       "yield_diff_baseline": 0.01476,
       "note": null,
       "asset_category": "주식",
-      "price": 306.7099914550781,
+      "price": 306.71,
       "live_dividend": 3.32,
-      "live_yield": 0.010824557701069413,
-      "avg_yield_5y": 0.01121167587533765,
-      "live_yield_diff_5y": -0.0345281275139056,
-      "live_yield_diff": -0.0014245663220099453,
+      "live_yield": 0.010824557399497897,
+      "avg_yield_5y": 0.011212488877171238,
+      "live_yield_diff_5y": -0.034598159420534576,
+      "live_yield_diff": -0.001424594142260501,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "LIN",
@@ -1704,14 +1704,14 @@
       "yield_diff_baseline": -0.328564,
       "note": null,
       "asset_category": "주식",
-      "price": 511.9599914550781,
+      "price": 511.96,
       "live_dividend": 6.4,
-      "live_yield": 0.012500976847448768,
-      "avg_yield_5y": 0.013563516439686448,
-      "live_yield_diff_5y": -0.07833806203299322,
-      "live_yield_diff": -0.31199907278762967,
+      "live_yield": 0.012500976638799908,
+      "avg_yield_5y": 0.013563887433430042,
+      "live_yield_diff_5y": -0.07836328632530867,
+      "live_yield_diff": -0.31199908427078105,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ROP",
@@ -1728,14 +1728,14 @@
       "yield_diff_baseline": 0.996337,
       "note": null,
       "asset_category": "주식",
-      "price": 458.8399963378906,
+      "price": 458.84,
       "live_dividend": 4.0,
-      "live_yield": 0.00871763584675472,
-      "avg_yield_5y": 0.006559353155354208,
-      "live_yield_diff_5y": 0.32903895251298804,
-      "live_yield_diff": 0.596636601969729,
+      "live_yield": 0.00871763577717723,
+      "avg_yield_5y": 0.006560833931590858,
+      "live_yield_diff_5y": 0.32873897862301105,
+      "live_yield_diff": 0.596636589226599,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "WST",
@@ -1752,14 +1752,14 @@
       "yield_diff_baseline": -0.328358,
       "note": null,
       "asset_category": "주식",
-      "price": 379.0199890136719,
+      "price": 379.02,
       "live_dividend": 1.04,
-      "live_yield": 0.0027439186062624406,
-      "avg_yield_5y": 0.002634900864957488,
-      "live_yield_diff_5y": 0.041374513460760334,
-      "live_yield_diff": -0.317433182521781,
+      "live_yield": 0.002743918526726822,
+      "avg_yield_5y": 0.00263529285908524,
+      "live_yield_diff_5y": 0.0412195810674674,
+      "live_yield_diff": -0.3174332023067607,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "AOS",
@@ -1776,14 +1776,14 @@
       "yield_diff_baseline": 0.628838,
       "note": null,
       "asset_category": "주식",
-      "price": 61.720001220703125,
+      "price": 61.72,
       "live_dividend": 1.52,
-      "live_yield": 0.024627348832425767,
-      "avg_yield_5y": 0.01905007305021901,
-      "live_yield_diff_5y": 0.292769259598332,
-      "live_yield_diff": 0.6440152758628683,
+      "live_yield": 0.024627349319507455,
+      "avg_yield_5y": 0.019049485495033207,
+      "live_yield_diff_5y": 0.2928091588577849,
+      "live_yield_diff": 0.6440153083783348,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "BRO",
@@ -1800,14 +1800,14 @@
       "yield_diff_baseline": 0.219512,
       "note": null,
       "asset_category": "주식",
-      "price": 74.2300033569336,
+      "price": 74.23,
       "live_dividend": 0.66,
-      "live_yield": 0.00889128344540687,
-      "avg_yield_5y": 0.0071489022958984875,
-      "live_yield_diff_5y": 0.24372708947330715,
-      "live_yield_diff": -0.014270128003673064,
+      "live_yield": 0.00889128384750101,
+      "avg_yield_5y": 0.0071496075732729565,
+      "live_yield_diff_5y": 0.2436044575004201,
+      "live_yield_diff": -0.014270083425608655,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CAT",
@@ -1827,11 +1827,11 @@
       "price": 584.0,
       "live_dividend": 6.52,
       "live_yield": 0.011164383561643836,
-      "avg_yield_5y": 0.016042559648382148,
-      "live_yield_diff_5y": -0.3040771668397857,
+      "avg_yield_5y": 0.016040997067184863,
+      "live_yield_diff_5y": -0.30400937579604304,
       "live_yield_diff": -0.5386618362957093,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ESS",
@@ -1848,14 +1848,14 @@
       "yield_diff_baseline": 0.18468,
       "note": null,
       "asset_category": "주식",
-      "price": 279.6600036621094,
+      "price": 279.66,
       "live_dividend": 10.36,
-      "live_yield": 0.03704498270877931,
-      "avg_yield_5y": 0.03500975167285687,
-      "live_yield_diff_5y": 0.0581332611250812,
-      "live_yield_diff": 0.20236879937615415,
+      "live_yield": 0.03704498319387828,
+      "avg_yield_5y": 0.03501088730725692,
+      "live_yield_diff_5y": 0.058098952727763054,
+      "live_yield_diff": 0.20236881512100868,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "IBM",
@@ -1872,14 +1872,14 @@
       "yield_diff_baseline": -0.342802,
       "note": null,
       "asset_category": "주식",
-      "price": 284.510009765625,
+      "price": 284.51,
       "live_dividend": 6.76,
-      "live_yield": 0.023760148212601674,
-      "avg_yield_5y": 0.03665876006158493,
-      "live_yield_diff_5y": -0.3518561955536471,
-      "live_yield_diff": -0.4280176164515726,
+      "live_yield": 0.023760149028153668,
+      "avg_yield_5y": 0.036661497484887326,
+      "live_yield_diff_5y": -0.35190456860230207,
+      "live_yield_diff": -0.42801759681864066,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ALB",
@@ -1896,14 +1896,14 @@
       "yield_diff_baseline": -0.231332,
       "note": "배당성향: 적자·실적저점으로 산출불가(기존값 유지)",
       "asset_category": "주식",
-      "price": 81.61000061035156,
+      "price": 81.61,
       "live_dividend": 1.64,
-      "live_yield": 0.020095576372192545,
-      "avg_yield_5y": 0.012180128503108012,
-      "live_yield_diff_5y": 0.6498657109458855,
-      "live_yield_diff": 0.47112564950165037,
+      "live_yield": 0.02009557652248499,
+      "avg_yield_5y": 0.012176218633334918,
+      "live_yield_diff_5y": 0.6503955068176248,
+      "live_yield_diff": 0.47112566050402555,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "EXPD",
@@ -1920,14 +1920,14 @@
       "yield_diff_baseline": -0.246309,
       "note": null,
       "asset_category": "주식",
-      "price": 204.52000427246094,
+      "price": 204.52,
       "live_dividend": 1.62,
-      "live_yield": 0.007920985557196844,
-      "avg_yield_5y": 0.011833841601842173,
-      "live_yield_diff_5y": -0.33064968894261815,
-      "live_yield_diff": -0.38453880674461194,
+      "live_yield": 0.00792098572266771,
+      "avg_yield_5y": 0.011835301369749335,
+      "live_yield_diff_5y": -0.33073223273270375,
+      "live_yield_diff": -0.3845387938875128,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CHD",
@@ -1944,14 +1944,14 @@
       "yield_diff_baseline": -0.025522,
       "note": null,
       "asset_category": "주식",
-      "price": 108.98999786376953,
+      "price": 108.99,
       "live_dividend": 1.23,
-      "live_yield": 0.01128543925230112,
-      "avg_yield_5y": 0.011882652974526075,
-      "live_yield_diff_5y": -0.05025929171753613,
-      "live_yield_diff": -0.12718953965188554,
+      "live_yield": 0.011285439031103772,
+      "avg_yield_5y": 0.011883607928136256,
+      "live_yield_diff_5y": -0.050335630445719114,
+      "live_yield_diff": -0.12718955675918242,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "NEE",
@@ -1968,14 +1968,14 @@
       "yield_diff_baseline": 0.170213,
       "note": null,
       "asset_category": "주식",
-      "price": 84.1500015258789,
+      "price": 84.15,
       "live_dividend": 2.49,
-      "live_yield": 0.029590017288760748,
-      "avg_yield_5y": 0.027240373214905418,
-      "live_yield_diff_5y": 0.0862559427992583,
-      "live_yield_diff": 0.2107208383289995,
+      "live_yield": 0.029590017825311943,
+      "avg_yield_5y": 0.027239711258176764,
+      "live_yield_diff_5y": 0.08628235978197707,
+      "live_yield_diff": 0.21072086028281276,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "O",
@@ -1992,14 +1992,14 @@
       "yield_diff_baseline": 0.211096,
       "note": "배당성향: 실적저점으로 PER 왜곡(기존값 유지)",
       "asset_category": "주식",
-      "price": 59.709999084472656,
+      "price": 59.71,
       "live_dividend": 3.29,
-      "live_yield": 0.055099649144954535,
-      "avg_yield_5y": 0.05147087683415323,
-      "live_yield_diff_5y": 0.0705014667322211,
-      "live_yield_diff": 0.24266236231291247,
+      "live_yield": 0.05509964830011723,
+      "avg_yield_5y": 0.051469985632668816,
+      "live_yield_diff_5y": 0.07051998602355565,
+      "live_yield_diff": 0.24266234325929711,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SJM",
@@ -2016,14 +2016,14 @@
       "yield_diff_baseline": 0.394313,
       "note": "배당성향: 적자·실적저점으로 산출불가(기존값 유지)",
       "asset_category": "주식",
-      "price": 130.27000427246094,
+      "price": 130.27,
       "live_dividend": 4.48,
-      "live_yield": 0.034390111714666396,
-      "avg_yield_5y": 0.03488031153279299,
-      "live_yield_diff_5y": -0.014053768346240999,
-      "live_yield_diff": 0.1781470268813428,
+      "live_yield": 0.03439011284255777,
+      "avg_yield_5y": 0.03488484092709649,
+      "live_yield_diff_5y": -0.014181749762672629,
+      "live_yield_diff": 0.17814706552099233,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "CHRW",
@@ -2040,14 +2040,14 @@
       "yield_diff_baseline": -0.447279,
       "note": null,
       "asset_category": "주식",
-      "price": 146.4600067138672,
+      "price": 146.46,
       "live_dividend": 2.56,
-      "live_yield": 0.01747917440015803,
-      "avg_yield_5y": 0.02247208969943924,
-      "live_yield_diff_5y": -0.22218295521514417,
-      "live_yield_diff": -0.2568378231225328,
+      "live_yield": 0.017479175201420182,
+      "avg_yield_5y": 0.02247071548714613,
+      "live_yield_diff_5y": -0.2221353516126911,
+      "live_yield_diff": -0.25683778905526433,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "TTC",
@@ -2064,14 +2064,14 @@
       "yield_diff_baseline": 0.613406,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 91.79000091552734,
+      "price": 91.79,
       "live_dividend": 1.56,
-      "live_yield": 0.016995315224319907,
-      "avg_yield_5y": 0.016159288873439336,
-      "live_yield_diff_5y": 0.05173658057779568,
-      "live_yield_diff": 0.3246543432829234,
+      "live_yield": 0.01699531539383375,
+      "avg_yield_5y": 0.01615867889635728,
+      "live_yield_diff_5y": 0.051776293275131426,
+      "live_yield_diff": 0.32465435649522617,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "COST",
@@ -2088,14 +2088,14 @@
       "yield_diff_baseline": -0.738646,
       "note": "5년성장률: 특별배당 왜곡 → DGR10(12.5%)로 대체",
       "asset_category": "주식",
-      "price": 1056.8299560546875,
+      "price": 1056.83,
       "live_dividend": 5.88,
-      "live_yield": 0.005563808980160787,
-      "avg_yield_5y": 0.017851900165874977,
-      "live_yield_diff_5y": -0.6883351952193664,
-      "live_yield_diff": -0.7616191525209604,
+      "live_yield": 0.00556380874880539,
+      "avg_yield_5y": 0.01785405136520977,
+      "live_yield_diff_5y": -0.6883727600533864,
+      "live_yield_diff": -0.7616191624333595,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "MSFT",
@@ -2112,14 +2112,14 @@
       "yield_diff_baseline": -0.242647,
       "note": null,
       "asset_category": "주식",
-      "price": 461.8399963378906,
+      "price": 461.84,
       "live_dividend": 3.92,
-      "live_yield": 0.00848778804582368,
-      "avg_yield_5y": 0.008257537708454993,
-      "live_yield_diff_5y": 0.02788365557603573,
-      "live_yield_diff": -0.37589793780708236,
+      "live_yield": 0.0084877879785207,
+      "avg_yield_5y": 0.008257766146272577,
+      "live_yield_diff_5y": 0.027855212677819825,
+      "live_yield_diff": -0.3758979427558308,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "WSM",
@@ -2136,14 +2136,14 @@
       "yield_diff_baseline": -0.364462,
       "note": null,
       "asset_category": "주식",
-      "price": 175.14999389648438,
+      "price": 175.15,
       "live_dividend": 3.04,
-      "live_yield": 0.017356552132092418,
-      "avg_yield_5y": 0.018093033301604562,
-      "live_yield_diff_5y": -0.04070523484013211,
-      "live_yield_diff": -0.24960864106820507,
+      "live_yield": 0.017356551527262346,
+      "avg_yield_5y": 0.018091037114876127,
+      "live_yield_diff_5y": -0.040599418538023915,
+      "live_yield_diff": -0.2496086672173651,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "KR",
@@ -2160,14 +2160,14 @@
       "yield_diff_baseline": 0.042911,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 68.45999908447266,
+      "price": 68.46,
       "live_dividend": 1.56,
-      "live_yield": 0.022787029226733105,
-      "avg_yield_5y": 0.021724276795498446,
-      "live_yield_diff_5y": 0.04892003730383676,
-      "live_yield_diff": 0.2377528097084794,
+      "live_yield": 0.02278702892199825,
+      "avg_yield_5y": 0.021725464505528085,
+      "live_yield_diff_5y": 0.04886267983821694,
+      "live_yield_diff": 0.2377527931557985,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "MCK",
@@ -2184,14 +2184,14 @@
       "yield_diff_baseline": -0.435173,
       "note": null,
       "asset_category": "주식",
-      "price": 1106.8199462890625,
+      "price": 1106.82,
       "live_dividend": 3.76,
-      "live_yield": 0.003397119841042348,
-      "avg_yield_5y": 0.004995076105459418,
-      "live_yield_diff_5y": -0.31990628985023234,
-      "live_yield_diff": -0.5639127290061171,
+      "live_yield": 0.0033971196761894435,
+      "avg_yield_5y": 0.004995831208856373,
+      "live_yield_diff_5y": -0.3200091167677582,
+      "live_yield_diff": -0.5639127501682357,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "BLK",
@@ -2208,14 +2208,14 @@
       "yield_diff_baseline": -0.03895,
       "note": null,
       "asset_category": "주식",
-      "price": 1138.93994140625,
+      "price": 1138.94,
       "live_dividend": 22.92,
-      "live_yield": 0.02012397595934748,
-      "avg_yield_5y": 0.024425634372996535,
-      "live_yield_diff_5y": -0.17611245415204865,
-      "live_yield_diff": -0.14801117868977645,
+      "live_yield": 0.02012397492405219,
+      "avg_yield_5y": 0.02442659494270292,
+      "live_yield_diff_5y": -0.17614489570663938,
+      "live_yield_diff": -0.14801122252107582,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "HD",
@@ -2232,14 +2232,14 @@
       "yield_diff_baseline": 0.329319,
       "note": null,
       "asset_category": "주식",
-      "price": 330.3599853515625,
+      "price": 330.36,
       "live_dividend": 9.32,
-      "live_yield": 0.02821164915018943,
-      "avg_yield_5y": 0.025588346139581282,
-      "live_yield_diff_5y": 0.1025194436677678,
-      "live_yield_diff": 0.306699821685476,
+      "live_yield": 0.02821164789926141,
+      "avg_yield_5y": 0.025587915636903845,
+      "live_yield_diff_5y": 0.10253794406659376,
+      "live_yield_diff": 0.3066997637453177,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "MCO",
@@ -2256,14 +2256,14 @@
       "yield_diff_baseline": -0.208984,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 482.4100036621094,
+      "price": 482.41,
       "live_dividend": 4.12,
-      "live_yield": 0.008540453076685654,
-      "avg_yield_5y": 0.008624159825412791,
-      "live_yield_diff_5y": -0.009706075771054064,
-      "live_yield_diff": -0.16597137922991664,
+      "live_yield": 0.008540453141518625,
+      "avg_yield_5y": 0.008624305784332568,
+      "live_yield_diff_5y": -0.009722828122151585,
+      "live_yield_diff": -0.16597137289857186,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "MKTX",
@@ -2287,7 +2287,7 @@
       "live_yield_diff_5y": 2.9999998831303856,
       "live_yield_diff": 1.4027309809980946,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "UNH",
@@ -2304,14 +2304,14 @@
       "yield_diff_baseline": 0.564528,
       "note": null,
       "asset_category": "주식",
-      "price": 353.8500061035156,
+      "price": 353.85,
       "live_dividend": 9.28,
-      "live_yield": 0.026225801441092017,
-      "avg_yield_5y": 0.018131820132111863,
-      "live_yield_diff_5y": 0.44639651452561735,
-      "live_yield_diff": 0.8908292315134835,
+      "live_yield": 0.026225801893457676,
+      "avg_yield_5y": 0.018131344488095735,
+      "live_yield_diff_5y": 0.4464344831502383,
+      "live_yield_diff": 0.8908292641281669,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "AVGO",
@@ -2328,14 +2328,14 @@
       "yield_diff_baseline": -0.696007,
       "note": null,
       "asset_category": "주식",
-      "price": 397.9800109863281,
+      "price": 397.98,
       "live_dividend": 2.88,
-      "live_yield": 0.0072365443502109385,
-      "avg_yield_5y": 0.017183094337027256,
-      "live_yield_diff_5y": -0.5788567409178941,
-      "live_yield_diff": -0.6716631420049484,
+      "live_yield": 0.007236544549977385,
+      "avg_yield_5y": 0.017183670949042346,
+      "live_yield_diff_5y": -0.5788708610961455,
+      "live_yield_diff": -0.671663132941135,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "BBY",
@@ -2352,14 +2352,14 @@
       "yield_diff_baseline": 0.519722,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 95.12000274658203,
+      "price": 95.12,
       "live_dividend": 3.84,
-      "live_yield": 0.04037005770732049,
-      "avg_yield_5y": 0.04705638381076869,
-      "live_yield_diff_5y": -0.1420917963083695,
-      "live_yield_diff": 0.17082533953945742,
+      "live_yield": 0.04037005887300252,
+      "avg_yield_5y": 0.04706448432446415,
+      "live_yield_diff_5y": -0.14223943059292934,
+      "live_yield_diff": 0.1708253733469409,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "HPQ",
@@ -2376,14 +2376,14 @@
       "yield_diff_baseline": 0.344347,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 32.68000030517578,
+      "price": 32.68,
       "live_dividend": 1.24,
-      "live_yield": 0.03794369609609862,
-      "avg_yield_5y": 0.03828115893730015,
-      "live_yield_diff_5y": -0.008815376821643555,
-      "live_yield_diff": 0.22914467431482408,
+      "live_yield": 0.037943696450428395,
+      "avg_yield_5y": 0.0382924903323163,
+      "live_yield_diff_5y": -0.009108675848996542,
+      "live_yield_diff": 0.22914468579295086,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "INTU",
@@ -2400,14 +2400,14 @@
       "yield_diff_baseline": -0.070081,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 277.8500061035156,
+      "price": 277.85,
       "live_dividend": 5.52,
-      "live_yield": 0.01986683418658437,
-      "avg_yield_5y": 0.00788736761666177,
-      "live_yield_diff_5y": 1.5188168159699345,
-      "live_yield_diff": 1.677470914634012,
+      "live_yield": 0.019866834622998018,
+      "avg_yield_5y": 0.007884819743120743,
+      "live_yield_diff_5y": 1.5196307931238637,
+      "live_yield_diff": 1.6774709734498676,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "LFUS",
@@ -2424,14 +2424,14 @@
       "yield_diff_baseline": -0.304933,
       "note": "배당성향: 적자·실적저점으로 산출불가(기존값 유지)",
       "asset_category": "주식",
-      "price": 392.8500061035156,
+      "price": 392.85,
       "live_dividend": 3.2,
-      "live_yield": 0.008145602520766675,
-      "avg_yield_5y": 0.01002908473801876,
-      "live_yield_diff_5y": -0.18780200451513643,
-      "live_yield_diff": -0.0868158609005971,
+      "live_yield": 0.00814560264732086,
+      "avg_yield_5y": 0.01002908263496101,
+      "live_yield_diff_5y": -0.18780182158180742,
+      "live_yield_diff": -0.08681584671290814,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "POOL",
@@ -2448,14 +2448,14 @@
       "yield_diff_baseline": 0.448999,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 199.3699951171875,
+      "price": 199.37,
       "live_dividend": 5.2,
-      "live_yield": 0.026082159439004337,
-      "avg_yield_5y": 0.01527009607047281,
-      "live_yield_diff_5y": 0.7080547050020459,
-      "live_yield_diff": 1.4863831686372106,
+      "live_yield": 0.026082158800220696,
+      "avg_yield_5y": 0.01526950905578379,
+      "live_yield_diff_5y": 0.7081203269165545,
+      "live_yield_diff": 1.4863831077426786,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SBUX",
@@ -2472,14 +2472,14 @@
       "yield_diff_baseline": 0.375138,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 107.81999969482422,
+      "price": 107.82,
       "live_dividend": 2.52,
-      "live_yield": 0.023372287211395438,
-      "avg_yield_5y": 0.024398935660751943,
-      "live_yield_diff_5y": -0.042077591565109485,
-      "live_yield_diff": 0.2856043570624552,
+      "live_yield": 0.02337228714524207,
+      "avg_yield_5y": 0.024400384184728625,
+      "live_yield_diff_5y": -0.042134461150411154,
+      "live_yield_diff": 0.2856043534236561,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "TSCO",
@@ -2496,14 +2496,14 @@
       "yield_diff_baseline": 0.268437,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 36.689998626708984,
+      "price": 36.69,
       "live_dividend": 0.96,
-      "live_yield": 0.026165168599956143,
-      "avg_yield_5y": 0.018992687729297214,
-      "live_yield_diff_5y": 0.37764433201284103,
-      "live_yield_diff": 0.9295847050115151,
+      "live_yield": 0.02616516762060507,
+      "avg_yield_5y": 0.01899182073522775,
+      "live_yield_diff_5y": 0.3777071711756181,
+      "live_yield_diff": 0.9295846327879846,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "AMGN",
@@ -2520,14 +2520,14 @@
       "yield_diff_baseline": 0.038586,
       "note": null,
       "asset_category": "주식",
-      "price": 476.5899963378906,
+      "price": 476.59,
       "live_dividend": 10.56,
-      "live_yield": 0.022157410103323318,
-      "avg_yield_5y": 0.03067723078929228,
-      "live_yield_diff_5y": -0.27772456857294825,
-      "live_yield_diff": -0.20095888556352987,
+      "live_yield": 0.02215740993306616,
+      "avg_yield_5y": 0.03068201205462324,
+      "live_yield_diff_5y": -0.2778371283597933,
+      "live_yield_diff": -0.20095889170334807,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "FNF",
@@ -2544,14 +2544,14 @@
       "yield_diff_baseline": 0.486121,
       "note": null,
       "asset_category": "주식",
-      "price": 43.400001525878906,
+      "price": 43.4,
       "live_dividend": 2.16,
-      "live_yield": 0.049769583503632316,
-      "avg_yield_5y": 0.04075228107832382,
-      "live_yield_diff_5y": 0.2212711089221655,
-      "live_yield_diff": 0.684820023819645,
+      "live_yield": 0.049769585253456226,
+      "avg_yield_5y": 0.040749227893706316,
+      "live_yield_diff_5y": 0.22136265706136476,
+      "live_yield_diff": 0.6848200830553902,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "TSN",
@@ -2568,14 +2568,14 @@
       "yield_diff_baseline": 0.463081,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 64.55000305175781,
+      "price": 64.55,
       "live_dividend": 2.08,
-      "live_yield": 0.03222308135806289,
-      "avg_yield_5y": 0.032334988282676655,
-      "live_yield_diff_5y": -0.0034608617648306415,
-      "live_yield_diff": 0.46869103728636696,
+      "live_yield": 0.032223082881487224,
+      "avg_yield_5y": 0.03233707826808665,
+      "live_yield_diff_5y": -0.003525222212543748,
+      "live_yield_diff": 0.4686911067222982,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "AMT",
@@ -2592,14 +2592,14 @@
       "yield_diff_baseline": 0.401246,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 200.88999938964844,
+      "price": 200.89,
       "live_dividend": 7.16,
-      "live_yield": 0.03564139589702714,
-      "avg_yield_5y": 0.03065508156350762,
-      "live_yield_diff_5y": 0.16265865491792791,
-      "live_yield_diff": 0.585471347732524,
+      "live_yield": 0.03564139578874011,
+      "avg_yield_5y": 0.030657991830162667,
+      "live_yield_diff_5y": 0.16254828385969333,
+      "live_yield_diff": 0.5854713429154852,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "NKE",
@@ -2616,14 +2616,14 @@
       "yield_diff_baseline": 1.269058,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 33.41999816894531,
+      "price": 33.42,
       "live_dividend": 1.64,
-      "live_yield": 0.049072414418141065,
-      "avg_yield_5y": 0.020057305895032764,
-      "live_yield_diff_5y": 1.446610460794436,
-      "live_yield_diff": 3.4011134007301402,
+      "live_yield": 0.04907241172950329,
+      "avg_yield_5y": 0.02004973016396815,
+      "live_yield_diff_5y": 1.4475347712006865,
+      "live_yield_diff": 3.4011131595967075,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "JPM",
@@ -2640,14 +2640,14 @@
       "yield_diff_baseline": -0.197995,
       "note": null,
       "asset_category": "주식",
-      "price": 311.19000244140625,
+      "price": 311.19,
       "live_dividend": 6.6,
-      "live_yield": 0.02120890757485922,
-      "avg_yield_5y": 0.02412916589620852,
-      "live_yield_diff_5y": -0.12102607831164902,
-      "live_yield_diff": -0.11408071951298167,
+      "live_yield": 0.021208907741251323,
+      "avg_yield_5y": 0.02412862316668509,
+      "live_yield_diff_5y": -0.12100630049480328,
+      "live_yield_diff": -0.11408071256260134,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "DKS",
@@ -2664,14 +2664,14 @@
       "yield_diff_baseline": -0.101531,
       "note": null,
       "asset_category": "주식",
-      "price": 124.0999984741211,
+      "price": 124.1,
       "live_dividend": 5.0,
-      "live_yield": 0.04029008913358419,
-      "avg_yield_5y": 0.02434219360514732,
-      "live_yield_diff_5y": 0.6551544116001352,
-      "live_yield_diff": 0.6232912624328844,
+      "live_yield": 0.040290088638195005,
+      "avg_yield_5y": 0.02433503396551261,
+      "live_yield_diff_5y": 0.65564135621482,
+      "live_yield_diff": 0.6232912424736103,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "MSCI",
@@ -2688,14 +2688,14 @@
       "yield_diff_baseline": 0.293882,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 653.530029296875,
+      "price": 653.53,
       "live_dividend": 8.2,
-      "live_yield": 0.012547242869347993,
-      "avg_yield_5y": 0.011774104617906844,
-      "live_yield_diff_5y": 0.06566429266012368,
-      "live_yield_diff": 0.25849978629368037,
+      "live_yield": 0.012547243431824093,
+      "avg_yield_5y": 0.011775421703371874,
+      "live_yield_diff_5y": 0.06554514546440485,
+      "live_yield_diff": 0.258499842710541,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ALLY",
@@ -2712,14 +2712,14 @@
       "yield_diff_baseline": 0.417811,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 37.59000015258789,
+      "price": 37.59,
       "live_dividend": 1.4,
-      "live_yield": 0.03724394770728982,
-      "avg_yield_5y": 0.03383009015241407,
-      "live_yield_diff_5y": 0.10091186690592215,
-      "live_yield_diff": 0.650152756193612,
+      "live_yield": 0.037243947858472994,
+      "avg_yield_5y": 0.03382789024591735,
+      "live_yield_diff_5y": 0.10098346623812655,
+      "live_yield_diff": 0.6501527628920245,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "FMC",
@@ -2736,14 +2736,14 @@
       "yield_diff_baseline": 1.848265,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 3.259999990463257,
+      "price": 3.26,
       "live_dividend": 0.0,
       "live_yield": 0.0,
-      "avg_yield_5y": 0.030908450568293992,
+      "avg_yield_5y": 0.030896267589930793,
       "live_yield_diff_5y": -1.0,
       "live_yield_diff": -1.0,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SLGN",
@@ -2760,14 +2760,14 @@
       "yield_diff_baseline": 0.163476,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 38.529998779296875,
+      "price": 38.53,
       "live_dividend": 0.84,
-      "live_yield": 0.021801194565605666,
-      "avg_yield_5y": 0.01642996963986679,
-      "live_yield_diff_5y": 0.3269163025539482,
-      "live_yield_diff": 0.6053898796469562,
+      "live_yield": 0.02180119387490267,
+      "avg_yield_5y": 0.01642890799326297,
+      "live_yield_diff_5y": 0.3270020066971415,
+      "live_yield_diff": 0.6053898287851746,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "ASML",
@@ -2784,14 +2784,14 @@
       "yield_diff_baseline": -0.152915,
       "note": "★2026.06 미반영(수동확인 필요)",
       "asset_category": "주식",
-      "price": 1375.280029296875,
+      "price": 1375.28,
       "live_dividend": 9.31,
-      "live_yield": 0.006769530424112846,
-      "avg_yield_5y": 0.00885833985478593,
-      "live_yield_diff_5y": -0.23580145545494674,
-      "live_yield_diff": -0.25527718106569364,
+      "live_yield": 0.006769530568320634,
+      "avg_yield_5y": 0.008857796626820734,
+      "live_yield_diff_5y": -0.2357545726639274,
+      "live_yield_diff": -0.2552771652012505,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SCHD",
@@ -2809,14 +2809,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 34.970001220703125,
+      "price": 34.97,
       "live_dividend": 1.3350000000000002,
-      "live_yield": 0.03817557773517167,
-      "avg_yield_5y": 0.03568455746658263,
-      "live_yield_diff_5y": 0.06980667396315035,
+      "live_yield": 0.038175579067772386,
+      "avg_yield_5y": 0.03568643271643766,
+      "live_yield_diff_5y": 0.0697504951283121,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "VIG",
@@ -2834,14 +2834,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 245.27999877929688,
+      "price": 245.28,
       "live_dividend": 4.715,
-      "live_yield": 0.019222928993254604,
-      "avg_yield_5y": 0.0183060898110689,
-      "live_yield_diff_5y": 0.05008383503239071,
+      "live_yield": 0.019222928897586433,
+      "avg_yield_5y": 0.018306722676138032,
+      "live_yield_diff_5y": 0.05004752831278933,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "VYM",
@@ -2859,14 +2859,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 161.4600067138672,
+      "price": 161.46,
       "live_dividend": 4.518,
-      "live_yield": 0.027982161601210722,
-      "avg_yield_5y": 0.027015612621855513,
-      "live_yield_diff_5y": 0.03577742222189236,
+      "live_yield": 0.02798216276477146,
+      "avg_yield_5y": 0.02701598591589055,
+      "live_yield_diff_5y": 0.035763153411795826,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "DGRO",
@@ -2884,14 +2884,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 79.52999877929688,
+      "price": 79.53,
       "live_dividend": 2.023,
-      "live_yield": 0.02543694242488313,
-      "avg_yield_5y": 0.023151139191632027,
-      "live_yield_diff_5y": 0.09873394195985417,
+      "live_yield": 0.02543694203445241,
+      "avg_yield_5y": 0.0231519868304913,
+      "live_yield_diff_5y": 0.09869369832881085,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "DGRW",
@@ -2909,14 +2909,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 94.9800033569336,
+      "price": 94.98,
       "live_dividend": 1.178,
-      "live_yield": 0.012402610637663293,
-      "avg_yield_5y": 0.016803905474233792,
-      "live_yield_diff_5y": -0.2619209470869262,
+      "live_yield": 0.012402611076016002,
+      "avg_yield_5y": 0.016803910143764547,
+      "live_yield_diff_5y": -0.2619211261006262,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "NOBL",
@@ -2934,14 +2934,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 58.90999984741211,
+      "price": 58.91,
       "live_dividend": 1.6035,
-      "live_yield": 0.02721948742409377,
-      "avg_yield_5y": 0.021187852338554115,
-      "live_yield_diff_5y": 0.28467420808688065,
+      "live_yield": 0.027219487353590224,
+      "avg_yield_5y": 0.021188741021457826,
+      "live_yield_diff_5y": 0.28462032387979375,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SDY",
@@ -2959,14 +2959,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 159.7100067138672,
+      "price": 159.71,
       "live_dividend": 4.923,
-      "live_yield": 0.03082461832726571,
-      "avg_yield_5y": 0.026095515729175244,
-      "live_yield_diff_5y": 0.18122280652239592,
+      "live_yield": 0.030824619623066808,
+      "avg_yield_5y": 0.02609644583045419,
+      "live_yield_diff_5y": 0.18118075631183858,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "DVY",
@@ -2984,14 +2984,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 154.1699981689453,
+      "price": 154.17,
       "live_dividend": 7.333,
-      "live_yield": 0.04756437755135874,
-      "avg_yield_5y": 0.03709544997081282,
-      "live_yield_diff_5y": 0.28221594801472977,
+      "live_yield": 0.04756437698644354,
+      "avg_yield_5y": 0.03709510588440572,
+      "live_yield_diff_5y": 0.28222782635158794,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "HDV",
@@ -3009,14 +3009,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 30.579999923706055,
+      "price": 30.58,
       "live_dividend": 1.1622000000000001,
-      "live_yield": 0.038005232272713185,
-      "avg_yield_5y": 0.03535101753376936,
-      "live_yield_diff_5y": 0.0750817069525188,
+      "live_yield": 0.038005232177894054,
+      "avg_yield_5y": 0.03535325733239471,
+      "live_yield_diff_5y": 0.07501359268158021,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SPYD",
@@ -3034,14 +3034,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 47.91999816894531,
+      "price": 47.92,
       "live_dividend": 2.7150000000000007,
-      "live_yield": 0.05665693037858804,
-      "avg_yield_5y": 0.04636692097925706,
-      "live_yield_diff_5y": 0.22192565695562066,
+      "live_yield": 0.0566569282136895,
+      "avg_yield_5y": 0.046367231605772906,
+      "live_yield_diff_5y": 0.2219174242577701,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SPHD",
@@ -3059,14 +3059,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 51.63999938964844,
+      "price": 51.64,
       "live_dividend": 2.667,
-      "live_yield": 0.05164601145472935,
-      "avg_yield_5y": 0.04159067967298241,
-      "live_yield_diff_5y": 0.24176887371905467,
+      "live_yield": 0.051646010844306735,
+      "avg_yield_5y": 0.04159127756146962,
+      "live_yield_diff_5y": 0.24175100820062034,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "RDVY",
@@ -3084,14 +3084,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 75.16000366210938,
+      "price": 75.16,
       "live_dividend": 0.9440000000000001,
-      "live_yield": 0.012559871660515916,
-      "avg_yield_5y": 0.016757842299161208,
-      "live_yield_diff_5y": -0.2505078257512553,
+      "live_yield": 0.012559872272485366,
+      "avg_yield_5y": 0.01675772742244431,
+      "live_yield_diff_5y": -0.2505026513521508,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "JEPI",
@@ -3109,14 +3109,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 57.130001068115234,
+      "price": 57.13,
       "live_dividend": 4.973,
-      "live_yield": 0.08704708396680699,
-      "avg_yield_5y": 0.08514214127244676,
-      "live_yield_diff_5y": 0.02237367613605809,
+      "live_yield": 0.08704708559425871,
+      "avg_yield_5y": 0.08514218537877363,
+      "live_yield_diff_5y": 0.022373165628891366,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "JEPQ",
@@ -3134,14 +3134,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 55.41999816894531,
+      "price": 55.42,
       "live_dividend": 7.59,
-      "live_yield": 0.13695417269524685,
-      "avg_yield_5y": 0.10307332484300055,
-      "live_yield_diff_5y": 0.3287062671535336,
+      "live_yield": 0.13695416817033562,
+      "avg_yield_5y": 0.1030688766684876,
+      "live_yield_diff_5y": 0.32876356662775336,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "QYLD",
@@ -3159,14 +3159,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 17.049999237060547,
+      "price": 17.05,
       "live_dividend": 2.3,
-      "live_yield": 0.13489736674008931,
-      "avg_yield_5y": 0.12098201199318988,
-      "live_yield_diff_5y": 0.11502003080989211,
+      "live_yield": 0.1348973607038123,
+      "avg_yield_5y": 0.12097798299632292,
+      "live_yield_diff_5y": 0.11505711504474708,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "XYLD",
@@ -3184,14 +3184,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 39.79999923706055,
+      "price": 39.8,
       "live_dividend": 4.607,
-      "live_yield": 0.11575377106314369,
-      "avg_yield_5y": 0.11096647436524312,
-      "live_yield_diff_5y": 0.04314182932534479,
+      "live_yield": 0.11575376884422112,
+      "avg_yield_5y": 0.11096478577611697,
+      "live_yield_diff_5y": 0.04315768317497063,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "RYLD",
@@ -3209,14 +3209,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 15.270000457763672,
+      "price": 15.27,
       "live_dividend": 2.0039999999999996,
-      "live_yield": 0.13123771708737003,
-      "avg_yield_5y": 0.11775971319166541,
-      "live_yield_diff_5y": 0.11445343683682262,
+      "live_yield": 0.13123772102161096,
+      "avg_yield_5y": 0.11775784457366192,
+      "live_yield_diff_5y": 0.11447115473922313,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "DIVO",
@@ -3234,14 +3234,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 45.34000015258789,
+      "price": 45.34,
       "live_dividend": 2.993,
-      "live_yield": 0.06601235090267567,
-      "avg_yield_5y": 0.05112115825060749,
-      "live_yield_diff_5y": 0.29129216085183707,
+      "live_yield": 0.06601235112483457,
+      "avg_yield_5y": 0.05112040318436878,
+      "live_yield_diff_5y": 0.2913112380345885,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "VNQ",
@@ -3259,14 +3259,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 97.44000244140625,
+      "price": 97.44,
       "live_dividend": 4.202,
-      "live_yield": 0.04312397264693005,
-      "avg_yield_5y": 0.037904832685883995,
-      "live_yield_diff_5y": 0.1376906212539409,
+      "live_yield": 0.043123973727422,
+      "avg_yield_5y": 0.03790570206092837,
+      "live_yield_diff_5y": 0.13766455659114163,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SCHH",
@@ -3284,14 +3284,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 23.8799991607666,
+      "price": 23.88,
       "live_dividend": 0.9109999999999999,
-      "live_yield": 0.03814908006767094,
-      "avg_yield_5y": 0.029905299748643498,
-      "live_yield_diff_5y": 0.2756628553573144,
+      "live_yield": 0.03814907872696817,
+      "avg_yield_5y": 0.02990619688034628,
+      "live_yield_diff_5y": 0.27562454295346844,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "PFF",
@@ -3309,14 +3309,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 27.469999313354492,
+      "price": 27.47,
       "live_dividend": 1.814,
-      "live_yield": 0.06603567693276668,
-      "avg_yield_5y": 0.060804828444242634,
-      "live_yield_diff_5y": 0.08602686040502,
+      "live_yield": 0.06603567528212596,
+      "avg_yield_5y": 0.06080057339100951,
+      "live_yield_diff_5y": 0.08610283750861068,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "PFFD",
@@ -3334,14 +3334,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 16.469999313354492,
+      "price": 16.47,
       "live_dividend": 1.3000000000000003,
-      "live_yield": 0.07893139369750378,
-      "avg_yield_5y": 0.06188166400113667,
-      "live_yield_diff_5y": 0.27552151306167094,
+      "live_yield": 0.07893139040680026,
+      "avg_yield_5y": 0.06187684525472932,
+      "live_yield_diff_5y": 0.27562079291312036,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "VYMI",
@@ -3359,14 +3359,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 97.19000244140625,
+      "price": 97.19,
       "live_dividend": 4.683,
-      "live_yield": 0.04818396833381375,
-      "avg_yield_5y": 0.04409392935223961,
-      "live_yield_diff_5y": 0.09275741676141634,
+      "live_yield": 0.04818396954419179,
+      "avg_yield_5y": 0.04409328436454342,
+      "live_yield_diff_5y": 0.09277342884754118,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "IDV",
@@ -3384,14 +3384,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 40.84000015258789,
+      "price": 40.84,
       "live_dividend": 2.939,
-      "live_yield": 0.0719637607497356,
-      "avg_yield_5y": 0.0623468601320231,
-      "live_yield_diff_5y": 0.15424835504704087,
+      "live_yield": 0.0719637610186092,
+      "avg_yield_5y": 0.062344819266693774,
+      "live_yield_diff_5y": 0.15428614382164252,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "SCHY",
@@ -3409,14 +3409,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 32.29999923706055,
+      "price": 32.3,
       "live_dividend": 1.516,
-      "live_yield": 0.04693498562874775,
-      "avg_yield_5y": 0.03934581908850468,
-      "live_yield_diff_5y": 0.19288368411322074,
+      "live_yield": 0.046934984520123846,
+      "avg_yield_5y": 0.03934580938511219,
+      "live_yield_diff_5y": 0.19288395012362558,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "XLU",
@@ -3434,14 +3434,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 43.59000015258789,
+      "price": 43.59,
       "live_dividend": 1.561,
-      "live_yield": 0.03581096569249095,
-      "avg_yield_5y": 0.02992284501872903,
-      "live_yield_diff_5y": 0.19677676604869893,
+      "live_yield": 0.03581096581784813,
+      "avg_yield_5y": 0.0299225819892222,
+      "live_yield_diff_5y": 0.19678729030625974,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "FDVV",
@@ -3459,14 +3459,14 @@
       "yield_diff_baseline": null,
       "note": "ETF",
       "asset_category": "ETF",
-      "price": 60.040000915527344,
+      "price": 60.04,
       "live_dividend": 2.091,
-      "live_yield": 0.03482678161417604,
-      "avg_yield_5y": 0.031628379851811515,
-      "live_yield_diff_5y": 0.10112442614354569,
+      "live_yield": 0.03482678214523651,
+      "avg_yield_5y": 0.03162834228200745,
+      "live_yield_diff_5y": 0.10112575090755142,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "VOO",
@@ -3484,14 +3484,14 @@
       "yield_diff_baseline": null,
       "note": "비교용 ETF",
       "asset_category": "ETF",
-      "price": 676.8699951171875,
+      "price": 676.87,
       "live_dividend": 9.472,
-      "live_yield": 0.013993824616734707,
-      "avg_yield_5y": 0.013875747766337274,
-      "live_yield_diff_5y": 0.008509584664250584,
+      "live_yield": 0.013993824515785897,
+      "avg_yield_5y": 0.013875855517904045,
+      "live_yield_diff_5y": 0.008501745908901667,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "QQQ",
@@ -3509,14 +3509,14 @@
       "yield_diff_baseline": null,
       "note": "비교용 ETF",
       "asset_category": "ETF",
-      "price": 674.719970703125,
+      "price": 674.72,
       "live_dividend": 4.272,
-      "live_yield": 0.006331515570152982,
-      "avg_yield_5y": 0.006115595167676546,
-      "live_yield_diff_5y": 0.03530652316845058,
+      "live_yield": 0.006331515295233578,
+      "avg_yield_5y": 0.006115597150107335,
+      "live_yield_diff_5y": 0.03530614260987641,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     },
     {
       "ticker": "DIA",
@@ -3534,14 +3534,14 @@
       "yield_diff_baseline": null,
       "note": "비교용 ETF",
       "asset_category": "ETF",
-      "price": 503.79998779296875,
+      "price": 503.8,
       "live_dividend": 8.293,
-      "live_yield": 0.01646089758026735,
-      "avg_yield_5y": 0.017195521835773157,
-      "live_yield_diff_5y": -0.042721835517519,
+      "live_yield": 0.016460897181421196,
+      "avg_yield_5y": 0.017195488175841933,
+      "live_yield_diff_5y": -0.04271998485351345,
       "live_yield_diff": null,
       "status": "ok",
-      "fetched_at": "2026-12-29T22:34:47Z"
+      "fetched_at": "2026-12-30T00:58:48Z"
     }
   ]
 }
